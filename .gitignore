@@ -4,8 +4,6 @@ jayex-customer-support-workflow.json
 workflows/*-private.json
 
 # Local webhook configuration and secrets
-.env
-.env.*
 !.env.example
 *.key
 *.pem
@@ -16,10 +14,15 @@ actual-results.csv
 expected-results.csv
 
 # Local editor and OS files
-.vscode/
 .DS_Store
 Thumbs.db
 
 # Temporary files and logs
 *.log
 *.tmp
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
